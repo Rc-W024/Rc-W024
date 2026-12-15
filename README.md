@@ -40,7 +40,7 @@
   
 - mmWave radio based healthy and patient cohorts vital signal datasets - [`DATASET`](https://github.com/Rc-W024/VS_DATASET)
 
-- Spaceborne SAR maritime target reconnaissance & identification - [`Ship Detection`](https://github.com/Rc-W024/SAR_Ship_detection_CFAR)
+- Spaceborne SAR maritime target reconnaissance - [`Ship Detection`](https://github.com/Rc-W024/SAR_Ship_detection_CFAR)
 
 <!-- Mission planning for autonomous radar beam orientation - `mmVital`-->
 
